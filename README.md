@@ -2,7 +2,8 @@
 
 An interactive Excel dashboard that analyses one year (2015) of pizza orders: revenue, order volume, best/worst sellers, category and size mix, and ordering patterns by month and weekday. Built with an Excel Table, a shared PivotCache, 10 PivotTables, native charts, slicers and a timeline.
 
-<img width="1072" height="424" alt="Pizza Sales Dashboard" src="https://github.com/user-attachments/assets/b939b707-7d64-426e-9760-dd002a0820a2" />
+<img width="1086" height="429" alt="dashboard" src="https://github.com/user-attachments/assets/8aeaaca0-4f87-4dec-8eb6-b9467124ac9f" />
+
 
 
 ---
@@ -154,7 +155,8 @@ All PivotTables live on the `pivot` sheet and feed the dashboard.
 
 ## 🖥 Stage 4 – Dashboard Build
 
-<img width="1072" height="424" alt="Pizza Sales Dashboard" src="https://github.com/user-attachments/assets/6aedae13-d08b-40e8-a144-2370c8ed3129" />
+<img width="1086" height="429" alt="dashboard" src="https://github.com/user-attachments/assets/1c1e4085-e284-4e05-b876-6a74f1268c08" />
+
 
 
 1. **Layout** – a dark-grey title banner (*Pizza Sales Dashboard*) over a KPI strip, then a grid of rounded light-grey chart cards, with the filter panel on the right.
